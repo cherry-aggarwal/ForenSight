@@ -1,0 +1,4 @@
+file_id,owner,filename,type
+1,Alice,invoice.pdf,pdf
+2,Bob,photo.jpg,image
+3,Charlie,report.docx,document
